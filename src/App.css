@@ -36,3 +36,19 @@
     transform: rotate(360deg);
   }
 }
+
+.Firstcomponent{
+  background-color: rgb(106, 30, 183);
+}
+
+.Secondcomponent{
+  background-color: greenyellow;
+}
+
+.Thirdcomponent{
+  background-color: blue;
+}
+
+.Fourthcomponent{
+  background-color: red;
+}
